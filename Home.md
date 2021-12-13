@@ -1,5 +1,5 @@
 
-# OneTrueWorkshop workflow/concept:
+# OneTrueWorkshop concept
 
 All code and text changes (as we learn and expand our curriculum) will be written in otn-workshop-base. This will be an ever-changing collection of our repertoire for all workshop contexts. As we near an upcoming workshop, we should follow these steps:
 
