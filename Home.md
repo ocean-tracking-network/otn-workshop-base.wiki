@@ -13,4 +13,5 @@ There should _NEVER_ be extra code that lives in workshop-specific repos. All ne
 
 ## Checklists
 
+* [How to fork otn-workshop-base](https://github.com/ocean-tracking-network/otn-workshop-base/wiki/Forking-and-website-creation-steps)
 * [After forking: checklist of editing](https://github.com/ocean-tracking-network/otn-workshop-base/wiki/After-forking:-checklist-of-editing)
