@@ -14,5 +14,6 @@
 **master** --> create a new branch to make these changes. use `git checkout -b ＜new-branch＞`
 - [ ] - remove excess Data folders
 - [ ] - remove excess Code folders
+- [ ] - edit README.md
 - [ ] - edit setup/setup.R, including link to git repo (two places to change this) and remove extra packages we dont need
 - [ ] - edit setup/install_instructions.docx, including link to git repo (two places to change this) and remove extra packages we dont need
