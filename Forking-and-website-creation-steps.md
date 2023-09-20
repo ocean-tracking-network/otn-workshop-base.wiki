@@ -10,17 +10,19 @@
 
 5. Provide a useful description. 
 
-6. Click Create Fork.
+6. Make sure to uncheck the 'Copy the gh-pages branch only.' You will need both master and gh-pages in your new fork.
+
+7. Click Create Fork.
 
 **How to stand up the website**
 
-7. In your new fork's repo site, go to the "Settings" tab (it's just under the 'Unwatch' button next to the 'Fork' button). 
+1. In your new fork's repo site, go to the "Settings" tab (it's just under the 'Unwatch' button next to the 'Fork' button). 
 
-8. In the left sidebar of that page, click the 'Pages' tab. 
+2. In the left sidebar of that page, click the 'Pages' tab. 
 
-9. Under the 'Source' section, set the source branch to gh-pages (the folder will default to /(root), this is fine). Click 'Save'. This step will happen automatically when you push a commit to gh-pages, but it's fine to do it manually too. 
+3. Under the 'Source' section, set the source branch to gh-pages (the folder will default to /(root), this is fine). Click 'Save'. This step will happen automatically when you push a commit to gh-pages, but it's fine to do it manually too. 
 
-10. The site will now be published at the link on this page (in the highlighted box at the top of the settings). Note that it may take a while  for the site to be visible, depending on your caching settings. Give it about 15 minutes. 
+4. The site will now be published at the link on this page (in the highlighted box at the top of the settings). Note that it may take a while  for the site to be visible, depending on your caching settings. Give it about 15 minutes. 
 
 **Notes**
 
