@@ -17,3 +17,4 @@
 - [ ] - edit README.md
 - [ ] - edit setup/setup.R, including link to git repo (two places to change this) and remove extra packages we dont need
 - [ ] - edit setup/install_instructions.docx, including link to git repo (two places to change this) and remove extra packages we dont need
+- [ ]- confirm master is the `default` branch (in Settings tab, along the top). this way participants will not accidently download the .md files, but will download the .R files and dataset
